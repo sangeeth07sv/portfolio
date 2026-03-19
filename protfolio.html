@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sangeeth Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* makes circle */
+    margin-right: 10px;
+    border: 2px solid #00ffcc;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: #020617;
+}
+
+nav h2 {
+    color: #00ffcc;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+}
+
+.hero span {
+    color: #00ffcc;
+}
+
+.btn {
+    padding: 10px 20px;
+    background: #00ffcc;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* Section */
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #00ffcc;
+}
+
+/* Projects */
+.projects {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #1e293b;
+    margin: 15px;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background: #020617;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">
+        <img src="D:\C Drive\Desktop\my protfolio\DSC05388_cropped_processed_by_imagy.jpg" alt="profile">
+        <h2>Sangeeth</h2>
+    </div>
+
+    <div>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+    <h1>Hi, I'm <span>Sangeeth</span> 👋</h1>
+    <p>Web Developer | Editor | Future IT Company Owner 🚀</p>
+    <button class="btn" onclick="scrollToProjects()">View My Work</button>
+</div>
+
+<!-- About -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hi, I'm Sangeeth 👋 — a passionate beginner web developer and future IT company owner from Tamil Nadu. 
+        I enjoy building modern, clean, and user-friendly websites using HTML, CSS, and basic JavaScript.
+    </p>
+
+    <p>
+        I started my journey with basic computer knowledge and slowly stepped into web development, 
+        learning how to design websites, create login pages, and build small projects like food ordering systems.
+        I believe in learning by doing, and every project I build helps me improve my skills.
+    </p>
+
+    <p>
+        Currently, I am working on innovative ideas like the TailorMate app, which aims to provide 
+        smart tailoring services with AI-based measurement features. Along with development, 
+        I also have strong interest in video editing and content creation, building my personal brand online.
+    </p>
+
+    <p>
+        My goal is to grow step by step, gain real-world experience, and eventually build my own IT company. 
+        I am always eager to learn new technologies, improve my problem-solving skills, and take on new challenges.
+    </p>
+</section>
+
+<!-- Skills -->
+<section>
+    <h2>Skills</h2>
+    <p>HTML, CSS, JavaScript (Basic), Python (Beginner), Video Editing</p>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>🍔 Food Ordering Website</h3>
+            <p>Menu, login system, and order UI</p>
+        </div>
+
+        <div class="card">
+            <h3>👗 TailorMate App Idea</h3>
+            <p>Booking app with AI measurement concept</p>
+        </div>
+
+        <div class="card">
+            <h3>🔐 Login Page</h3>
+            <p>Modern login UI design</p>
+        </div>
+
+        <div class="card">
+            <h3>🎬 Editing Projects</h3>
+            <p>Instagram & content editing work</p>
+        </div>
+
+        <div class="card">
+            <h3>📱 Startup Ideas</h3>
+            <p>30 startups content plan in Tamil Nadu</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact:9787706005 </h2>
+    <p>Email: svsangeeth2@gmail.com</p>
+    <p>Instagram: spidyx.xx</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Sangeeth | All Rights Reserved</p>
+</footer>
+
+<script>
+function scrollToProjects() {
+    document.getElementById("projects").scrollIntoView({behavior: "smooth"});
+}
+</script>
+
+</body>
+</html>
